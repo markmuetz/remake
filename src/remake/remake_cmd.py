@@ -1092,10 +1092,10 @@ class RemakeCLI:
                     count += f" ({plural(files, 'file')})"
                 first = f"{'external':<18}  {row['rule']}: {count} produced by no rule"
                 if width and len(first) > width:
-                    print(f"{paint(f'{"external":<18}', 'dim')}  {row['rule']}: {count}")
+                    print(f"{paint('external'.ljust(18), 'dim')}  {row['rule']}: {count}")
                     print('  - produced by no rule')
                 else:
-                    print(f"{paint(f'{"external":<18}', 'dim')}  {row['rule']}: {count} "
+                    print(f"{paint('external'.ljust(18), 'dim')}  {row['rule']}: {count} "
                           f"produced by no rule")
                 show('e.g.', ex)
         unchecked = sorted({name for row in rows for name in row.get('unchecked', ())})
