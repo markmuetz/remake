@@ -6,7 +6,7 @@
 #
 # Completion is DB-tracked as usual (remake's own metadata DB); the token's
 # is_complete() is the opt-in verification layer. Run with
-# `remake run ex9_custom_token.py --check-outputs` after deleting a row
+# `remake run ex11_custom_token.py --check-outputs` after deleting a row
 # from data/results.db to see remake detect and recompute it.
 
 import sqlite3
